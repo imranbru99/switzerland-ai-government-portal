@@ -1,0 +1,572 @@
+{
+  "name": "Switzerland",
+  "slug": "switzerland",
+  "iso2": "CH",
+  "accent": "#FF0000",
+  "capital": "Bern",
+  "officialName": "Swiss Confederation",
+  "tagline": "Federal Council departments, cantons and the 2026 presidency",
+  "population": "≈9.1 million",
+  "departmentsOnline": 7,
+  "languages": [
+    "German",
+    "French",
+    "Italian",
+    "Romansh"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Organised as the seven Federal Departments, with the 2026 presidency named",
+    "Keeps cantonal schools and hospitals distinct from federal offices",
+    "Covers German, French, Italian and Romansh federal practice"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "foreign",
+    "justice",
+    "defence",
+    "finance"
+  ],
+  "nationalFocus": "Federal Office of Public Health rules, SERI recognition of qualifications, and cantonal administration of schools and care.",
+  "geo": {
+    "levels": [
+      "Canton",
+      "District",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Zürich",
+        "districts": [
+          {
+            "name": "Zürich",
+            "areas": [
+              "Zürich",
+              "Winterthur"
+            ]
+          },
+          {
+            "name": "Affoltern",
+            "areas": [
+              "Affoltern am Albis",
+              "Aeugst am Albis"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bern",
+        "districts": [
+          {
+            "name": "Bern-Mittelland",
+            "areas": [
+              "Bern",
+              "Köniz"
+            ]
+          },
+          {
+            "name": "Biel/Bienne",
+            "areas": [
+              "Biel/Bienne",
+              "Nidau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vaud",
+        "districts": [
+          {
+            "name": "Lausanne",
+            "areas": [
+              "Lausanne",
+              "Renens"
+            ]
+          },
+          {
+            "name": "Riviera-Pays-d'Enhaut",
+            "areas": [
+              "Vevey",
+              "Montreux"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Geneva",
+        "districts": [
+          {
+            "name": "Geneva",
+            "areas": [
+              "Genève",
+              "Carouge",
+              "Vernier"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ticino",
+        "districts": [
+          {
+            "name": "Lugano",
+            "areas": [
+              "Lugano",
+              "Paradiso"
+            ]
+          },
+          {
+            "name": "Locarno",
+            "areas": [
+              "Locarno",
+              "Ascona"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Basel-Stadt",
+        "districts": [
+          {
+            "name": "Basel",
+            "areas": [
+              "Basel",
+              "Riehen",
+              "Bettingen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Valais",
+        "districts": [
+          {
+            "name": "Sion",
+            "areas": [
+              "Sion",
+              "Sierre"
+            ]
+          },
+          {
+            "name": "Monthey",
+            "areas": [
+              "Monthey",
+              "Saint-Maurice"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Graubünden",
+        "districts": [
+          {
+            "name": "Plessur",
+            "areas": [
+              "Chur"
+            ]
+          },
+          {
+            "name": "Bernina",
+            "areas": [
+              "Poschiavo",
+              "Pontresina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Gallen",
+        "districts": [
+          {
+            "name": "St. Gallen",
+            "areas": [
+              "St. Gallen",
+              "Gossau"
+            ]
+          },
+          {
+            "name": "Sarganserland",
+            "areas": [
+              "Sargans",
+              "Bad Ragaz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lucerne",
+        "districts": [
+          {
+            "name": "Lucerne",
+            "areas": [
+              "Luzern",
+              "Kriens"
+            ]
+          },
+          {
+            "name": "Hochdorf",
+            "areas": [
+              "Hochdorf",
+              "Hitzkirch"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal republic with a collective executive. The seven-member Federal Council is both head of state and head of government, and the presidency rotates yearly.",
+  "executive": "Checked 2 December 2026: Guy Parmelin is President of the Swiss Confederation for 2026 and Ignazio Cassis is Vice President. The Federal Council also includes Beat Jans, Albert Rösti, Karin Keller-Sutter, Élisabeth Baume-Schneider and Martin Pfister. Viktor Rossi is Federal Chancellor.",
+  "repoDescription": "Citizen desk for Switzerland built on the seven Federal Departments, with Guy Parmelin as President of the Confederation for 2026 and cantonal administration beneath them. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.admin.ch/",
+    "https://www.bag.admin.ch/",
+    "https://www.sbfi.admin.ch/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Federal Department of Home Affairs",
+      "icon": "HeartPulse",
+      "description": "The FDHA includes the Federal Office of Public Health, social insurance, statistics and culture. Cantons still run hospitals and nursing homes.",
+      "services": [
+        {
+          "name": "Health-insurance obligation",
+          "description": "Confirm the compulsory health-insurance (KVG/LAMal) registration the canton enforces."
+        },
+        {
+          "name": "FOPH vaccination recommendation",
+          "description": "Read a Federal Office of Public Health vaccination recommendation."
+        },
+        {
+          "name": "AHV/AVS social-insurance number",
+          "description": "Request or correct an AHV/AVS number through the compensation office."
+        }
+      ],
+      "commonIssues": [
+        "Health-insurance obligation does not show the applicant in Switzerland",
+        "FOPH vaccination recommendation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Home Affairs record"
+      ],
+      "documentTips": [
+        "Start Health-insurance obligation only after the identity document matches the spelling held by Federal Department of Home Affairs.",
+        "Keep the receipt for FOPH vaccination recommendation; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health-insurance obligation",
+          "steps": [
+            {
+              "title": "Confirm Health-insurance obligation",
+              "body": "Check that Federal Department of Home Affairs is the body that accepts Health-insurance obligation for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Health-insurance obligation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Health-insurance obligation and save the reference number. Use it if you later ask about AHV/AVS social-insurance number."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Federal Department of Economic Affairs, Education and Research",
+      "icon": "GraduationCap",
+      "description": "The EAER houses the State Secretariat for Education, Research and Innovation and the State Secretariat for Economic Affairs. Cantons run compulsory schools.",
+      "services": [
+        {
+          "name": "SERI qualification recognition",
+          "description": "Ask SERI to recognise a foreign professional or higher-education qualification."
+        },
+        {
+          "name": "SECO work-permit coordination",
+          "description": "See how a cantonal work permit fits the federal labour-market rules SECO publishes."
+        },
+        {
+          "name": "Vocational diploma record",
+          "description": "Request confirmation of a federal vocational diploma."
+        }
+      ],
+      "commonIssues": [
+        "SERI qualification recognition does not show the applicant in Switzerland",
+        "SECO work-permit coordination was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Economic Affairs, Education and Research record"
+      ],
+      "documentTips": [
+        "Start SERI qualification recognition only after the identity document matches the spelling held by Federal Department of Economic Affairs, Education and Research.",
+        "Keep the receipt for SECO work-permit coordination; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SERI qualification recognition",
+          "steps": [
+            {
+              "title": "Confirm SERI qualification recognition",
+              "body": "Check that Federal Department of Economic Affairs, Education and Research is the body that accepts SERI qualification recognition for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SERI qualification recognition. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SERI qualification recognition and save the reference number. Use it if you later ask about Vocational diploma record."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "foreign",
+      "name": "Federal Department of Foreign Affairs",
+      "icon": "Globe",
+      "description": "The FDFA runs Swiss diplomacy, Swiss representations abroad and consular protection. Identity documents at home are a cantonal and federal-police matter.",
+      "services": [
+        {
+          "name": "Consular protection",
+          "description": "Contact a Swiss representation abroad in an emergency."
+        },
+        {
+          "name": "Swiss passport abroad",
+          "description": "Apply for a passport at a Swiss representation if you live outside Switzerland."
+        },
+        {
+          "name": "Visa for a visitor",
+          "description": "See which representation accepts a visa file for entry to Switzerland."
+        }
+      ],
+      "commonIssues": [
+        "Consular protection does not show the applicant in Switzerland",
+        "Swiss passport abroad was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular protection only after the identity document matches the spelling held by Federal Department of Foreign Affairs.",
+        "Keep the receipt for Swiss passport abroad; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular protection",
+          "steps": [
+            {
+              "title": "Confirm Consular protection",
+              "body": "Check that Federal Department of Foreign Affairs is the body that accepts Consular protection for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular protection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular protection and save the reference number. Use it if you later ask about Visa for a visitor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Federal Department of Justice and Police",
+      "icon": "Scale",
+      "description": "The FDJP includes the State Secretariat for Migration, the Federal Office of Police and the Federal Office of Justice.",
+      "services": [
+        {
+          "name": "SEM residence permit",
+          "description": "Follow a residence-permit file at the State Secretariat for Migration or the canton."
+        },
+        {
+          "name": "Criminal-record extract",
+          "description": "Order a criminal-record extract from the Federal Office of Justice."
+        },
+        {
+          "name": "fedpol security query",
+          "description": "Ask fedpol which office handles a security or identity question."
+        }
+      ],
+      "commonIssues": [
+        "SEM residence permit does not show the applicant in Switzerland",
+        "Criminal-record extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Justice and Police record"
+      ],
+      "documentTips": [
+        "Start SEM residence permit only after the identity document matches the spelling held by Federal Department of Justice and Police.",
+        "Keep the receipt for Criminal-record extract; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SEM residence permit",
+          "steps": [
+            {
+              "title": "Confirm SEM residence permit",
+              "body": "Check that Federal Department of Justice and Police is the body that accepts SEM residence permit for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SEM residence permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SEM residence permit and save the reference number. Use it if you later ask about fedpol security query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Federal Department of Defence, Civil Protection and Sport",
+      "icon": "Shield",
+      "description": "The DDPS directs the Swiss Armed Forces, civil protection and federal sport policy. Martin Pfister sits on the Federal Council for this department.",
+      "services": [
+        {
+          "name": "Military service record",
+          "description": "Request a service record from the Armed Forces personnel system."
+        },
+        {
+          "name": "Civil protection obligation",
+          "description": "Ask the canton how a civil-protection obligation is recorded."
+        },
+        {
+          "name": "Youth and Sport course",
+          "description": "Find a Jugend+Sport / Jeunesse+Sport course recognised by the federal programme."
+        }
+      ],
+      "commonIssues": [
+        "Military service record does not show the applicant in Switzerland",
+        "Civil protection obligation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Defence, Civil Protection and Sport record"
+      ],
+      "documentTips": [
+        "Start Military service record only after the identity document matches the spelling held by Federal Department of Defence, Civil Protection and Sport.",
+        "Keep the receipt for Civil protection obligation; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service record",
+          "steps": [
+            {
+              "title": "Confirm Military service record",
+              "body": "Check that Federal Department of Defence, Civil Protection and Sport is the body that accepts Military service record for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Military service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Military service record and save the reference number. Use it if you later ask about Youth and Sport course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Federal Department of Finance",
+      "icon": "Banknote",
+      "description": "The FDF includes the Federal Tax Administration, the Federal Customs Administration's successor offices and the Federal Finance Administration. Karin Keller-Sutter heads this department.",
+      "services": [
+        {
+          "name": "Direct federal tax",
+          "description": "File or correct the direct federal tax return with the cantonal tax office that collects it."
+        },
+        {
+          "name": "VAT with the Federal Tax Administration",
+          "description": "Register for Swiss VAT with the Federal Tax Administration."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Lodge a customs declaration through the federal customs e-service."
+        }
+      ],
+      "commonIssues": [
+        "Direct federal tax does not show the applicant in Switzerland",
+        "VAT with the Federal Tax Administration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of Finance record"
+      ],
+      "documentTips": [
+        "Start Direct federal tax only after the identity document matches the spelling held by Federal Department of Finance.",
+        "Keep the receipt for VAT with the Federal Tax Administration; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Direct federal tax",
+          "steps": [
+            {
+              "title": "Confirm Direct federal tax",
+              "body": "Check that Federal Department of Finance is the body that accepts Direct federal tax for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Direct federal tax. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Direct federal tax and save the reference number. Use it if you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "detec",
+      "name": "Federal Department of the Environment, Transport, Energy and Communications",
+      "icon": "Train",
+      "description": "DETEC covers environment, transport, energy and communications. Albert Rösti heads the department. Roads, rail and the motorway vignette are among its offices.",
+      "services": [
+        {
+          "name": "Motorway e-vignette",
+          "description": "Buy the electronic vignette for Swiss motorways."
+        },
+        {
+          "name": "Driving licence exchange",
+          "description": "Ask the cantonal road-traffic office how a foreign licence is exchanged."
+        },
+        {
+          "name": "Environmental impact pointer",
+          "description": "Find whether a project needs a federal or cantonal environmental decision."
+        }
+      ],
+      "commonIssues": [
+        "Motorway e-vignette does not show the applicant in Switzerland",
+        "Driving licence exchange was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Federal Department of the Environment, Transport, Energy and Communications record"
+      ],
+      "documentTips": [
+        "Start Motorway e-vignette only after the identity document matches the spelling held by Federal Department of the Environment, Transport, Energy and Communications.",
+        "Keep the receipt for Driving licence exchange; local counters in Switzerland ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Motorway e-vignette",
+          "steps": [
+            {
+              "title": "Confirm Motorway e-vignette",
+              "body": "Check that Federal Department of the Environment, Transport, Energy and Communications is the body that accepts Motorway e-vignette for a resident of Switzerland, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Motorway e-vignette. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Motorway e-vignette and save the reference number. Use it if you later ask about Environmental impact pointer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
